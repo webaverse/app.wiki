@@ -1,6 +1,6 @@
 This is an initial brain dump of what we're looking to have completed for Webaverse to be considered ready for our first proper public release
 
-todo:
+## To-do
 - [ ] add any outstanding tasks to this list
 - [ ] associate tickets with each task on this list for tracking status and accountability
 - [ ] add any required details to all listed tasks to avoid ambiguity and ensure expectations are well understood
